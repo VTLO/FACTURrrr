@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/banner.svg" alt="FACTURrrr" width="100%"></p>
+
 # Générateur de Factures Factur-X
 
 Une application Flask moderne pour générer des factures électroniques au format Factur-X avec une interface Bootstrap élégante.
